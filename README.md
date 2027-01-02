@@ -12,7 +12,7 @@ shipping lean, zero-bloat stuff in 2027 — one real commit at a time.
 ### currently building
 - **`amazon-feed-cleaner`** — CSV rule scanner & cleaner for Amazon seller listings (Next.js, PapaParse, Zod, Gemini API)
 - **`Czer ClientBrief`** — lightweight narrative client reporting MVP for small agencies (Next.js, Supabase, Gemini API)
-- **`CZER STUDIO`** — automated Pinterest affiliate & research workflows
+- **`CZER STUDIO`** — automated system and research workflows
 
 ### stack
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
